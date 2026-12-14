@@ -13,7 +13,11 @@ main{max-width:800px;margin:0 auto;padding:60px 26px 36px}
 h1,h2,h3,p{margin:0}
 h1{text-align:center;font-size:35px;line-height:1.25;font-weight:500;margin-bottom:22px}
 a{color:#1764ac;text-decoration:none}a:hover,a:focus-visible{color:#ad4900;text-decoration:underline}
-header{max-width:740px;margin:auto}header p+p{margin-top:12px}
+header{display:grid;grid-template-columns:minmax(0,1fr) 172px;align-items:center;gap:34px}
+.portrait{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;margin:0}
+@media(max-width:760px){header{grid-template-columns:minmax(0,1fr) 140px;gap:22px}}
+@media(max-width:660px){header{grid-template-columns:1fr}.portrait{grid-row:1;width:124px;justify-self:center}}
+header p+p{margin-top:12px}
 nav{text-align:center;margin-top:17px;font-size:15px}nav span{color:#aaa;margin:0 10px}
 h2{font-size:23px;font-weight:500;border-bottom:1px solid #d8dce0;margin:37px 0 22px;padding-bottom:5px}
 article{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;font-size:15px;line-height:1.48}
@@ -27,10 +31,14 @@ footer{text-align:right;font-size:13px;color:#737373;border-top:1px solid #e4e6e
 <body>
 <main>
 <header id="about">
+<div>
 <h1>Tianyu Zhang</h1>
 <p>I'm a PhD student working on <strong>whole-body control for humanoid robots</strong>. My research interests include motion generation, reinforcement learning, and robot navigation in dynamic environments.</p>
 <p>I'm particularly interested in how humanoids move through crowds. A robot needs to decide both when to pass through a gap and how to adjust its stride, turn its torso, and move its arms as people walk by.</p>
 <nav aria-label="Contact and profiles"><a href="mailto:tianyuzhang503@gmail.com">tianyuzhang503@gmail.com</a><span>/</span><a href="https://github.com/TianyuZhang503">GitHub</a><span>/</span><a href="https://openreview.net/profile?id=~Tianyu_Zhang29">OpenReview</a></nav>
+</div>
+<!-- To use a local photo later, replace the src below with assets/portrait.jpg. -->
+<img class="portrait" src="https://avatars.githubusercontent.com/u/116446378?v=4&amp;s=400" alt="Tianyu Zhang" width="400" height="400">
 </header>
 <section id="publications">
 <h2>Publications &amp; Preprints</h2>
