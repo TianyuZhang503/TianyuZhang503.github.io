@@ -18,14 +18,15 @@ header{display:grid;grid-template-columns:minmax(0,1fr) 172px;align-items:center
 @media(max-width:760px){header{grid-template-columns:minmax(0,1fr) 140px;gap:22px}}
 @media(max-width:660px){header{grid-template-columns:1fr}.portrait{grid-row:1;width:124px;justify-self:center}}
 header p+p{margin-top:12px}
-nav{text-align:center;margin-top:17px;font-size:15px}nav span{color:#aaa;margin:0 10px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;text-align:center;margin-top:17px;font-size:15px}nav span{color:#aaa;margin:0 10px}
 h2{font-size:23px;font-weight:500;border-bottom:1px solid #d8dce0;margin:37px 0 22px;padding-bottom:5px}
 article{display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start;font-size:15px;line-height:1.48}
 img{display:block;width:100%;height:auto;margin-top:5px}
 h3{font-size:16px;line-height:1.4;margin-bottom:6px}
 article p{margin-top:5px}.links a{margin-right:9px}.summary{margin-top:10px}
+.journal{display:block;margin-top:24px;padding-top:20px;border-top:1px solid #e4e6e8}
 footer{text-align:right;font-size:13px;color:#737373;border-top:1px solid #e4e6e8;margin-top:44px;padding-top:12px}
-@media(max-width:660px){main{padding:32px 20px}h1{font-size:31px}article{grid-template-columns:1fr;gap:14px}img{max-width:340px;margin:auto}nav span{margin:0 5px}nav a:first-child{display:block;margin-bottom:4px}nav span:first-of-type{display:none}}
+@media(max-width:660px){main{padding:32px 20px}h1{font-size:31px}article{grid-template-columns:1fr;gap:14px}img{max-width:340px;margin:auto}nav span{margin:0 5px}nav a:first-child{flex-basis:100%;margin-bottom:4px}nav span:first-of-type{display:none}}
 </style>
 </head>
 <body>
@@ -35,7 +36,7 @@ footer{text-align:right;font-size:13px;color:#737373;border-top:1px solid #e4e6e
 <h1>Tianyu Zhang</h1>
 <p>I'm a PhD student working on <strong>whole-body control for humanoid robots</strong>. My research interests include motion generation, reinforcement learning, and robot navigation in dynamic environments.</p>
 <p>I'm particularly interested in how humanoids move through crowds. A robot needs to decide both when to pass through a gap and how to adjust its stride, turn its torso, and move its arms as people walk by.</p>
-<nav aria-label="Contact and profiles"><a href="mailto:tianyuzhang503@gmail.com">tianyuzhang503@gmail.com</a><span>/</span><a href="https://github.com/TianyuZhang503">GitHub</a><span>/</span><a href="https://openreview.net/profile?id=~Tianyu_Zhang29">OpenReview</a></nav>
+<nav aria-label="Contact and profiles"><a href="mailto:tianyuzhang503@gmail.com">tianyuzhang503@gmail.com</a><span>/</span><a href="https://scholar.google.com/citations?user=vD3YORsAAAAJ">Google Scholar</a><span>/</span><a href="https://github.com/TianyuZhang503">GitHub</a><span>/</span><a href="https://openreview.net/profile?id=~Tianyu_Zhang29">OpenReview</a></nav>
 </div>
 <!-- To use a local photo later, replace the src below with assets/portrait.jpg. -->
 <img class="portrait" src="https://avatars.githubusercontent.com/u/116446378?v=4&amp;s=400" alt="Tianyu Zhang" width="400" height="400">
@@ -51,6 +52,16 @@ footer{text-align:right;font-size:13px;color:#737373;border-top:1px solid #e4e6e
 <p class="links"><a href="/STREAM-Nav/stream-nav.pdf">[Paper]</a> <a href="/STREAM-Nav/">[Project page]</a> <a href="/STREAM-Nav/#simulations">[Videos]</a> <a href="stream-nav.bib" download>[BibTeX]</a></p>
 <p class="summary">STREAM-Nav uses a time-stamped route to guide short sequences of whole-body motion, coordinating where and when a humanoid passes with how it moves.</p>
 </div>
+</article>
+<article class="journal">
+<h3><a href="https://doi.org/10.1007/s42235-026-00954-2">Adaptive Observation State Selection for a Quadruped Robot Under Varying Task Commands</a></h3>
+<p><strong>Tianyu Zhang</strong>, J. Zhao, Q. Niu, and X. Chen</p>
+<p><em>Journal of Bionic Engineering</em>, 2026</p>
+</article>
+<article class="journal">
+<h3><a href="https://doi.org/10.1017/S026357472400095X">Research on the biomimetic quadruped jumping robot based on an efficient energy storage structure</a></h3>
+<p><strong>Tianyu Zhang</strong>, Jieliang Zhao, Chenyang Zhang, Qun Niu, and Shaoze Yan</p>
+<p><em>Robotica</em>, 42(8), 2548–2565, 2024</p>
 </article>
 </section>
 <footer>Last updated December 2026</footer>
